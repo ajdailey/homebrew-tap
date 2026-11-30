@@ -1,9 +1,9 @@
 cask "qlogg@beta" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.0-rc1"
-  sha256 arm:   "a2ba34d7710291bb77ca3b7aad47a10a03c6d29097e80d814bc96cfea10bc7e8",
-         intel: "99bb1c1e8763c013e09b6b6e041cd21bd4a7f979d5eaf42663692c00a2132921"
+  version "0.2.0-rc2"
+  sha256 arm:   "1dc710de675af39cee01d7d224a9169fd84fd5112a90a6ad111bb1149d11e048",
+         intel: "3706018cbef481a1d514bfe2f1021e0b15e9b45b1a3e045eb49fad1f5abe50ab"
 
   url "https://github.com/ajdailey/qlogg/releases/download/v#{version}/qlogg-#{version}-macos-#{arch}.dmg"
   name "QLogg"
@@ -28,17 +28,8 @@ cask "qlogg@beta" do
   conflicts_with cask: "qlogg"
   depends_on :macos
 
-  # Started through a symlink, the launcher has no bundle identity; the shim runs it from the app.
-  shim = "#{staged_path}/qlogg.wrapper.sh"
   app "QLogg.app"
-  binary shim, target: "qlogg"
-
-  preflight do
-    File.write shim, <<~SH
-      #!/bin/sh
-      exec "#{appdir}/QLogg.app/Contents/MacOS/QLogg" "$@"
-    SH
-  end
+  binary "#{appdir}/QLogg.app/Contents/Resources/bin/qlogg"
 
   zap trash: [
     "~/Library/Application Support/QLogg",
