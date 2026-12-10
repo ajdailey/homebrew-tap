@@ -1,9 +1,9 @@
 cask "qconvoy@beta" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.0-rc1"
-  sha256 arm:   "bee9609bec7d9235e30f35a17c05c86eda2d57e9c0e2c69cfcd3e4b0dad45202",
-         intel: "f6f670f303a35e0505ada6d3edbc2b874c46cc00d2d81036e4b8b82a7e8c82ea"
+  version "0.1.0-rc2"
+  sha256 arm:   "2289a2af751cf49f19eb1582309178845cb764ff00ac78ff7b827ab80634095d",
+         intel: "318e53fa705755e10f766d66d032c1698ae53ad2ed9d5201f82b8ecc9da63ec3"
 
   url "https://github.com/ajdailey/qconvoy/releases/download/v#{version}/qconvoy-#{version}-macos-#{arch}.dmg"
   name "QConvoy"
