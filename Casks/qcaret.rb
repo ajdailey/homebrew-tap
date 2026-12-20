@@ -1,9 +1,9 @@
 cask "qcaret" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.3"
-  sha256 arm:   "62831c8709556e498f1f3f4dff8427fad936e603bfe495c3fbdd3cc7fe2fdfc3",
-         intel: "a86603102ac4e8adea64460b250f7b44db11e90c835a2576e8a1359789eb49ec"
+  version "0.2.4"
+  sha256 arm:   "374bf096cf1fec78468f3c06a58849c28d2d29dfd1dfe4097b73891103a28bd8",
+         intel: "09137487c3438d53785e58a33edce90519bc5e91c3ea6d7baef050c89b58ea77"
 
   url "https://github.com/ajdailey/qcaret/releases/download/v#{version}/qcaret-#{version}-macos-#{arch}.dmg"
   name "QCaret"
