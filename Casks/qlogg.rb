@@ -1,9 +1,9 @@
 cask "qlogg" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.3"
-  sha256 arm:   "ca374079f70e48728d732e1984c748600381bee4703b3173385204f4a6f31824",
-         intel: "fff7373b989e64ff19455086a4798ad2fa94102adbaff4eff14c3cd5d766c1f1"
+  version "0.2.4"
+  sha256 arm:   "669ad8e09f3a33da2a8564b0f7ab04491536f98310fd3ee144d73cde16e85ab8",
+         intel: "1731a5d829d0acde0df19e0db604f28d4c3bf99425e94f0a8269675cbdcb1371"
 
   url "https://github.com/ajdailey/qlogg/releases/download/v#{version}/qlogg-#{version}-macos-#{arch}.dmg"
   name "QLogg"
